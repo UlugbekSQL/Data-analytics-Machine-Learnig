@@ -1,7 +1,7 @@
-# Data-analytics-Machine-Learnig
+# 
 ## 1. Course Name
 
-**Data analytics-Machine Learnig**
+**System analysis and Design**
 
 ---
 
@@ -17,11 +17,11 @@
 | Ozodbek | 202490040  | I24E | Database Architect | +998 (99) 235-90-49 |
 
 ## 3.Introduction
-With the rapid growth of digital financial transactions, ensuring the authenticity and security of transactions has become a critical challenge. Fraudulent activities, transaction errors, and delayed confirmations can lead to financial losses and reduced trust in digital platforms.
+System Analysis and Design (SAD) is a structured process used to examine, understand, and develop information systems that meet the needs of organizations and users. It involves studying existing systems, identifying problems or opportunities for improvement, and designing efficient solutions that integrate technology, people, and processes.
 
-The purpose of this project is to develop a Transaction Confirmation System that uses Machine Learning and Data Analytics techniques to analyze transaction data and confirm whether a transaction is valid or suspicious. The system will analyze patterns in transaction data to help detect anomalies and improve transaction reliability.
+System analysis focuses on investigating and understanding the current system. Analysts collect information about how the system operates, identify weaknesses or inefficiencies, and determine the requirements for a new or improved system. This stage ensures that the proposed system will address real organizational needs.
 
-This project aims to combine data analysis, machine learning algorithms, and system design to create a solution that can automatically confirm or flag transactions.
+System design follows analysis and involves planning and creating the structure of the new system. It defines how the system will function, including its architecture, data structures, user interfaces, and procedures. Designers translate the requirements identified during analysis into a blueprint for building the system.
 
 ## 4. Problem Statement
 
@@ -69,7 +69,7 @@ The system will not include real financial institution integration but will simu
 ## 7.Methodology
 The project will follow a data analytics and machine learning pipeline consisting of the following stages:
 
-7.1 Data Collection
+7.1 System Collection
 
 Transaction datasets will be collected from open data sources or simulated datasets containing information such as:
 
@@ -85,9 +85,9 @@ Location
 
 Transaction type
 
-7.2 Data Preprocessing
+7.2 System Preprocessing
 
-The data will be prepared for analysis by:
+The system  will be prepared for analysis by:
 
 Removing missing or inconsistent data
 
@@ -97,9 +97,9 @@ Normalizing numeric values
 
 Splitting the dataset into training and testing sets
 
-7.3 Exploratory Data Analysis (EDA)
+7.3 Exploratory System Analysis (EsA)
 
-Data visualization techniques will be used to understand transaction patterns such as:
+System visualization techniques will be used to understand transaction patterns such as:
 
 Distribution of transaction amounts
 
@@ -115,22 +115,15 @@ The following tools and technologies will be used:
 
 Programming Language: Python
 
-Libraries: Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+
 
 Development Environment: Jupyter Notebook / VS Code
 
 Version Control: Git and GitHub
 
 Data Visualization: Matplotlib and Seaborn
-## 9.Project Timeline
-| Week                     | Activities                    |
-| ------------------------ | ----------------------------- |
-| Week 1  |Project planning and dataset collection            |
-| Week 2  |  Data preprocessing and cleaning               |
-| Week 3 | Exploratory data analysis              |
-| Week 4 | Model development and training              |
-| Week 5 | System implementation and documentation|
-## 10.Conclusion
+
+## 9.Conclusion
 The Transaction Confirmation System project aims to apply data analytics and machine learning techniques to improve transaction verification processes. By analyzing patterns in transaction data, the system will be able to identify suspicious activities and confirm legitimate transactions more efficiently.
 
 This project demonstrates how machine learning can enhance financial security systems and automate transaction verification in modern digital environments.
